@@ -2,7 +2,7 @@
 
 English · [中文](README.zh-CN.md)
 
-> [Demo video goes here: drag the recording onto this line in GitHub's web editor]
+https://github.com/user-attachments/assets/4dd8190a-43e6-49bb-b652-fccc03da6ec4
 
 Enter a budget, the areas you're willing to go to, the kinds of things you like and dislike, and this weekend's dates. A few seconds later you get 3 date plans. Each one says where to go, why it suits you, roughly what it costs, whether you need a reservation, and what to double-check before you leave.
 
